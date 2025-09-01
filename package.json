@@ -1,6 +1,6 @@
 {
     "name": "@nova-registry/logger",
-    "version": "0.1.0-dev.2",
+    "version": "0.1.0-dev.3",
     "description": " The logging utils for NovaRegistry.",
     "license": "BSD-3-Clause",
     "author": {
@@ -32,6 +32,6 @@
         "@nova-registry/types"
     ],
     "scripts": {
-        "prepublish": "tsc"
+        "prepublishOnly": "tsc"
     }
 }
